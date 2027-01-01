@@ -1,5 +1,5 @@
 # Created with YamlCreate.ps1 Dumplings Mod
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Untis.Untis.2026
 PackageVersion: "2026"
@@ -12,7 +12,7 @@ Author: Untis GmbH
 PackageName: Untis 2026
 PackageUrl: https://www.untis.at/support/hilfe-und-service/aktuelle-versionsdownloads-und-updates
 License: Proprietäre
-Copyright: © 2025 by Untis All Rights Reserved
+Copyright: © 2026 by Untis All Rights Reserved
 ShortDescription: die Komplettlösung für Stundenplanung, digitales Klassenbuch und Schulkommunikation
 Description: |-
   Untis ist die Komplettlösung für Stundenplanung, digitales Klassenbuch und Schulkommunikation
@@ -22,8 +22,9 @@ Description: |-
 Tags:
 - bildung
 ReleaseNotes: |-
-  Bug Fixes:
-  - Neue Totaloptimierung: Bei der Berechnung der idealen Verteilung von Schüler:innen traten numerische Fehler auf, wodurch die Optimierung vorzeitig abgebrochen wurde. (OPT-2424)
+  Verbesserungen/Änderungen:
+  - Dateikompatibilität: Im Rahmen von Maßnahmen zum Schutz personenbezogener Daten wurde die Kompatibilität mit neueren Dateiversionen eingeschränkt. (UN-9842)
+  - Im Zuge des neuen Markenauftritts von Untis wurden alle integrierten Verlinkungen und Online-Dienste auf die Domain untis.com aktualisiert. (KT-23)
 ReleaseNotesUrl: https://www.untis.at/fileadmin/downloads/2025/releasenotes.html
 ManifestType: defaultLocale
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0

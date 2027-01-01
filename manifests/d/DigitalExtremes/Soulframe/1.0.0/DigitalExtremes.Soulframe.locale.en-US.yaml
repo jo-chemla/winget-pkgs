@@ -1,5 +1,5 @@
-# Created with komac v2.12.1
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+# Automatically updated by the winget bot at 2026/Dec/17
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: DigitalExtremes.Soulframe
 PackageVersion: 1.0.0
@@ -13,7 +13,7 @@ PackageName: Soulframe
 PackageUrl: https://www.soulframe.com/
 License: Proprietary
 LicenseUrl: https://www.soulframe.com/participation-agreement
-Copyright: Copyright (c) Digital Extremes Ltd
+Copyright: Copyright © Digital Extremes Ltd
 CopyrightUrl: https://www.soulframe.com/participation-agreement
 ShortDescription: |
   Soulframe is a free-to-play MMORPG video game developed and published by Digital Extremes.
@@ -38,6 +38,10 @@ ReleaseNotes: |-
   - Fixed Vadagar Stag not dropping loot.
   - Fixed a crash during the Hanging Gardens Faction Tale.
   - Fixed crashes during The Shewolf Snared.
-ReleaseNotesUrl: https://www.soulframe.com/en/patch-notes/0-10-12
+Tags:
+- videogame
+- games
+- mmorpg
+- roleplayinggame
 ManifestType: defaultLocale
-ManifestVersion: 1.10.0
+ManifestVersion: 1.28.0

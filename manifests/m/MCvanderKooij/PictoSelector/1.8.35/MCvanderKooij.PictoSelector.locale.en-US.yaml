@@ -1,19 +1,18 @@
-# Created with komac v2.12.1
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
 
 PackageIdentifier: MCvanderKooij.PictoSelector
 PackageVersion: 1.8.35
 PackageLocale: en-US
-Publisher: M.C. van der Kooij
+Publisher: M.C. van der Kooĳ
 PublisherSupportUrl: https://www.pictoselector.eu/about/contact/
 PrivacyUrl: https://www.pictoselector.eu/privacy/
-Author: Martijn van der Kooij
+Author: Martĳn van der Kooĳ
 PackageName: Picto-Selector
 PackageUrl: https://www.pictoselector.eu/
 License: Freeware
 LicenseUrl: https://www.pictoselector.eu/about/freeware/
-Copyright: © 2009-2025 Martijn van der Kooij
-ShortDescription: Picto-Selector is a free tool for creating visual schedules.
+Copyright: © 2009-2025 Martĳn van der Kooĳ
+ShortDescription: A free tool for creating visual schedules.
 Description: |-
   Picto-Selector is a free tool for creating visual schedules. It is used by many teachers and parents. But there are also reports of people using it in daycare for elderly people.
 
@@ -29,7 +28,7 @@ Description: |-
 Moniker: pictoselector
 Tags:
 - pictogram
-ReleaseNotes: Added: 234 Arasaac pictos
+ReleaseNotes: "Added: 234 Arasaac pictos"
 ReleaseNotesUrl: https://www.pictoselector.eu/news/versions/version-1.8.35/
 PurchaseUrl: https://www.pictoselector.eu/about/donate/
 Documentations:

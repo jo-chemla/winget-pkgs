@@ -1,0 +1,48 @@
+# Created with YamlCreate.ps1 Dumplings Mod
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Alibaba.QoderIDE.CN
+PackageVersion: 1.106.3
+PackageLocale: zh-CN
+Publisher: Alibaba Cloud
+PublisherUrl: https://qoder.cn/
+PublisherSupportUrl: https://docs.qoder.cn/support/faq
+PrivacyUrl: https://terms.alicdn.com/legal-agreement/terms/privacy_policy_full/20231023213159724/20231023213159724.html
+Author: 通义云启（杭州）信息技术有限公司
+PackageName: Qoder CN IDE
+PackageUrl: https://qoder.cn/download
+License: 专有软件
+LicenseUrl: https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20231023213402278/20231023213402278.html
+Copyright: Copyright (C) 2026 Qoder. All rights reserved
+CopyrightUrl: https://terms.alicdn.com/legal-agreement/terms/c_platform_service_agreement/20231023213402278/20231023213402278.html
+ShortDescription: 面向真实软件开发的 AI 原生 Qoder CN IDE。
+Description: Qoder CN IDE 是阿里云推出的面向真实软件开发的 AI 原生集成开发环境。它将增强型上下文工程与智能体无缝结合，全面理解您的代码库，并系统化地完成软件开发任务。底层支持 GLM、DeepSeek、Kimi、MiniMax 等国内主流大模型，全链路在国内云上部署，满足金融、政务等行业对数据安全与合规的高要求。适用于 Windows 和 macOS 系统。Qoder CN 系列原名“智能编码助手通义灵码”，已于 2026 年 5 月 20 日正式更名。
+Tags:
+- 人工智能
+- 代码
+- 大语言模型
+- 开发
+- 智能体
+- 编程
+- 自主智能
+ReleaseNotes: |-
+  日常优化
+  优化
+  - 会话生成回复期间，支持从已完成的历史轮次 Fork 新会话，不影响原会话继续生成。
+  - 优化个人版配额耗尽时的行间会话提示，明确提示配额不足。
+  - Teams 版支持配置 MDM，通过组织白名单管理受管设备的登录权限。
+  - Markdown 预览支持数学公式渲染。
+  修复
+  - 修复 Windows 点击「重启并更新」后，因程序文件长时间被占用导致 IDE 关闭后未自动重新打开的问题。
+  - 修复从 Windows 通过 Remote SSH 重开 Linux 工作区时，因远端存储锁获取失败导致会话历史恢复失败、消息等待发送超时的问题。
+  - 修复通过 Remote SSH 连接 Windows 主机时，带图片的提问无法收到回复的问题。
+  - 修复重载会话后，编辑或复制带文档附件的历史消息再次发送失败的问题。
+  - 修复 Agent 回答即将结束时提交追问，在上一轮已结束后仍停留在「等待发送」的问题。
+  - 修复 Qoder CN IDE 专属版网页登录成功后，聊天区仍提示重新登录、无法发送消息的问题。
+ReleaseNotesUrl: https://docs.qoder.cn/product-overview/qoder-cn-update-log
+PurchaseUrl: https://qoder.cn/pricing
+Documentations:
+- DocumentLabel: 文档
+  DocumentUrl: https://docs.qoder.cn/
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
